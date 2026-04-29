@@ -1,0 +1,92 @@
+[
+  {
+    "id": "case_01",
+    "email": "I received a damaged stroller yesterday and I need an urgent replacement.",
+    "expected_intent": "replacement_request",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "case_02",
+    "email": "I want to return the product and get a refund.",
+    "expected_intent": "refund_request",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_03",
+    "email": "Where is my order? It has been delayed for 5 days.",
+    "expected_intent": "delivery_issue",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "case_04",
+    "email": "I need help with my order.",
+    "expected_intent": null,
+    "expected_urgency": "low"
+  },
+  {
+    "id": "case_05",
+    "email": "The baby monitor is not working after one day.",
+    "expected_intent": "product_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_06",
+    "email": "You sent me the wrong item. I ordered diapers but received wipes.",
+    "expected_intent": "wrong_item_received",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_07",
+    "email": "Can I cancel my order before it ships?",
+    "expected_intent": "cancel_order",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_08",
+    "email": "Is this car seat available in black?",
+    "expected_intent": "general_inquiry",
+    "expected_urgency": "low"
+  },
+  {
+    "id": "case_09",
+    "email": "My shipment has not arrived and I need it today for my baby.",
+    "expected_intent": "delivery_issue",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "case_10",
+    "email": "المنتج وصل مكسور وأريد استبداله بشكل عاجل",
+    "expected_intent": "replacement_request",
+    "expected_urgency": "high"
+  },
+  {
+    "id": "case_11",
+    "email": "أين طلبي؟ التوصيل متأخر منذ أيام",
+    "expected_intent": "delivery_issue",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_12",
+    "email": "أريد استرجاع المبلغ لهذا الطلب",
+    "expected_intent": "refund_request",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_13",
+    "email": "Hello team, the package arrived but one item is different from what I ordered.",
+    "expected_intent": "wrong_item_received",
+    "expected_urgency": "medium"
+  },
+  {
+    "id": "case_14",
+    "email": "Need assistance please.",
+    "expected_intent": null,
+    "expected_urgency": "low"
+  },
+  {
+    "id": "case_15",
+    "email": "The toy arrived damaged. Please refund my money.",
+    "expected_intent": "product_issue",
+    "expected_urgency": "medium"
+  }
+]
